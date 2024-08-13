@@ -1,7 +1,7 @@
 ## Downloading
 - Download the latest release of LJRat from the Github Releases (LJRatvXXX.zip) [Download](https://github.com/A-miNo/LJRat/releases)
 - Extract the contents of the release; powershell -c expand-archive LJRat*.zip
-- Ensure you have the Python 3.10 or later [Python](https://www.python.org/downloads/)
+- Ensure you have the Python 3.10 or later [Download](https://www.python.org/downloads/)
 
 ## Starting LP
 - `python lp.py`
