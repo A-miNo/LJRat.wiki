@@ -1,1 +1,3 @@
-Welcome to the LJRat wiki!
+- [Building](https://github.com/A-miNo/LJRat/wiki/Building)
+- [Getting Started](https://github.com/A-miNo/LJRat/wiki/Getting-Started)
+- [Developer Docs](https://github.com/A-miNo/LJRat/wiki/Developer-Documentation)
