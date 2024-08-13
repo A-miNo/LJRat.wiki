@@ -5,7 +5,6 @@
 
 ## Starting LP
 - `python lp.py`
-- 'Help xxx' for additional information on commands
 - `listen test_target 127.0.0.1 1234`
 
 ## Starting RAT
