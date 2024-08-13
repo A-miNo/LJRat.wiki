@@ -1,3 +1,3 @@
 - [Building](https://github.com/A-miNo/LJRat/wiki/Building)
-- [Getting Started](https://github.com/A-miNo/LJRat/wiki/Getting-Started)
+- [Using LJRat](https://github.com/A-miNo/LJRat/wiki/Using-LJRat)
 - [Developer Docs](https://github.com/A-miNo/LJRat/wiki/Developer-Documentation)
